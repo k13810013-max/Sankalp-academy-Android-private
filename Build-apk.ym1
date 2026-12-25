@@ -1,0 +1,8 @@
+build Sankalp academy app
+on
+push :null
+workflow-dispatch:null
+jobs 
+build 
+run-on: Ubuntu-latest
+steps: 6 items 
