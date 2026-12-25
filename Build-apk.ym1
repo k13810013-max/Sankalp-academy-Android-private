@@ -1,8 +1,5 @@
-build Sankalp academy app
-on
-push :null
-workflow-dispatch:null
-jobs 
-build 
-run-on: Ubuntu-latest
-steps: 6 items 
+- name: Extract Android Project ZIP
+        run: |
+          mkdir -p src_app
+          unzip -q sankalp-academy-android-v5.0-final.zip -d src_app
+          sed -i 's|/api/auth/\*|/api/auth/endpoints|g' src_app/sankalp-kotlin-android/app/src/main/java/com/sankalpacademy/app/network/AuthApiClient.kt
